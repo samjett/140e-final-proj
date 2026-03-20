@@ -1,0 +1,6 @@
+# tt-nanochat submission dependencies
+# Install tt-metal/ttnn per your environment; add tt-train to PYTHONPATH for train_ttml.py.
+# These are additional packages needed when using the tt-metal venv:
+
+numpy>=1.24,<2
+ml_dtypes
